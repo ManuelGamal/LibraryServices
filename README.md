@@ -2,8 +2,6 @@
 
 CSE336s Software Design Patterns · Fall 2026 · Scenario A (Library Services)
 
-**Team ID**: [enter team ID]
-
 **Team members**:
 
 | Name | Student ID | Part |
