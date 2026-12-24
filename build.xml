@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="LibraryServices" default="default" basedir=".">
+    <description>Builds and runs the Library Services project.</description>
+    <import file="nbproject/build-impl.xml"/>
+
+    <target name="demo" depends="jar" description="Run the Library Services demonstration.">
+        <java jar="${dist.jar}" fork="true" failonerror="true">
+            <arg value="--demo"/>
+        </java>
+    </target>
+</project>
